@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "siteName": "Northwind Studio",
+    "tagline": "Design and build, made simple",
+    "accentColor": "#4f46e5",
+    "footerText": "© Northwind Studio. All rights reserved."
+  },
+  "hero": {
+    "heading": "We build websites people love to use",
+    "subheading": "A small team doing thoughtful design and engineering for growing businesses.",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact"
+  },
+  "about": {
+    "heading": "About us",
+    "body": "We are a small studio focused on clear design and dependable engineering.\n\nEdit this text from the admin panel and it updates here immediately."
+  },
+  "services": {
+    "heading": "What we do",
+    "items": [
+      { "id": "s1", "icon": "✦", "title": "Web design", "description": "Clean, accessible interfaces tailored to your brand." },
+      { "id": "s2", "icon": "⚙", "title": "Development", "description": "Fast, maintainable sites and apps built on modern tools." },
+      { "id": "s3", "icon": "↗", "title": "Growth", "description": "SEO, analytics and iteration so the site keeps improving." }
+    ]
+  },
+  "testimonials": {
+    "heading": "What clients say",
+    "items": [
+      { "id": "t1", "name": "Asha R.", "role": "Founder, Bloom Co.", "quote": "They shipped our new site in three weeks and it just works." },
+      { "id": "t2", "name": "Daniel K.", "role": "Marketing Lead", "quote": "Updating content ourselves is finally painless." }
+    ]
+  },
+  "contact": {
+    "heading": "Contact",
+    "email": "hello@example.com",
+    "phone": "+91 00000 00000",
+    "address": "Chennai, India"
+  },
+  "posts": [
+    {
+      "id": "p1",
+      "slug": "welcome",
+      "title": "Welcome to our new site",
+      "excerpt": "A quick hello and what to expect here.",
+      "body": "This is the first post.\n\nCreate, edit, unpublish or delete posts from the admin panel.",
+      "published": true,
+      "date": "2026-12-17"
+    }
+  ]
+}
